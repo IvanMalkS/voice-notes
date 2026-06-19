@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Generated notes
+transcript.md
+summary.md
+topics.md
+topic_*.md
+
+# Audio recordings
+*.ogg
+*.mp3
+*.wav
+*.m4a
+*.flac
